@@ -1,0 +1,13 @@
+<StackPane StackPane.alignment="TOP_LEFT" mouseTransparent="true" minHeight="210" maxHeight="210" minWidth="210" maxWidth="210">
+    <StackPane fx:id="compass" StackPane.alignment="CENTER" minHeight="203" maxHeight="203" minWidth="203" maxWidth="203">
+    <!--north pointer box, holds a stylized panel and the letter N to point north-->
+        <HBox fx:id="compassPointer" StackPane.alignment="TOP_CENTER" maxHeight="30" maxWidth="43" alignment="TOP_CENTER">
+            <Label fx:id="compassN" styleClass="white-text">N</Label>
+        </HBox>
+    </StackPane>
+    <!--style class mini-map holds the background image, can use any image you like, designed to be circular-->
+    <StackPane fx:id="miniMap" styleClass="mini-map" minHeight="160" maxHeight="160" minWidth="160" maxWidth="160" StackPane.alignment="CENTER">
+
+    </StackPane>
+    <VBox styleClass="mmBorder" StackPane.alignment="CENTER" minWidth="180" minHeight="180" maxWidth="180" maxHeight="180"> </VBox>
+</StackPane>
